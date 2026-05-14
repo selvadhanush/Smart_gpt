@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+pydantic
+langchain
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langgraph
+groq
+python-dotenv
+sentence-transformers
+torch --extra-index-url https://download.pytorch.org/whl/cpu

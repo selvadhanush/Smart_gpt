@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Database (Phase 5)
+chroma_db/
+faiss_index/
+
+# OS files
+.DS_Store
+Thumbs.db
